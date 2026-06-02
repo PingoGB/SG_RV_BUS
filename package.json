@@ -1,0 +1,13 @@
+{
+  "name": "urbanflow",
+  "version": "1.0.0",
+  "description": "Plataforma colaborativa de mobilidade urbana inteligente para cidades brasileiras",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && node index.js\" \"cd frontend && npm run dev\"",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
